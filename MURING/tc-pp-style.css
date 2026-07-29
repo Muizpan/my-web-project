@@ -1,0 +1,323 @@
+html{
+    scroll-behavior: smooth;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #D5DCE4;
+
+}
+
+
+
+
+
+
+
+
+.header{
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 40px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    padding: 10px 0px;
+    justify-content: space-between;
+}
+
+.nav{
+    display: flex;
+    width: 50%;
+    margin-right: auto;
+    margin-left: auto;
+    justify-content: center;
+}
+
+.nav ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul li{
+    justify-content: space-between;
+    cursor: pointer;
+    letter-spacing: 5px;
+
+    color: #D9E2F3;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav ul li a:hover {
+    color: #afd6ff;
+    text-decoration: underline;
+}
+
+.logo{
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 6px rgba(197, 240, 255, 0.753));
+}
+
+.logo img{
+    height: 50px;
+}
+
+.right-nav{
+    width: 25%;
+    display: flex;
+    margin-right: 30px;
+    justify-content: space-between;
+}
+
+.search-bar{
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    background-color: #595959;
+    border: 2px solid #AFABAB;
+    border-radius: 15px;
+    margin-right: 10px;
+}
+
+.search-bar:hover {
+    background-color: #6d6d6d;
+    box-shadow: 0 0 8px rgba(255,255,255,0.15);
+    transform: translateY(-2px);
+}
+
+.search-bar input{
+    margin-left: 5%;
+    width: 90%;
+
+    color: white;
+    background-color: #595959;
+    outline: none;
+    border: none;
+}
+
+.search-bar input::placeholder{
+    color: white;
+}
+
+.search-bar img{
+    height: 15px;
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+.search-bar img:hover {
+    filter: brightness(1.3);
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+/* PAGE */
+.page {
+    max-width: 1000px;
+    margin: 120px auto 80px;
+    padding: 0 20px;
+}
+
+.page h1 {
+    color: #8ae0ff;
+    font-size: 2.5em;
+}
+
+.page h2 {
+    color: #ffffff;
+    margin-top: 60px;
+    font-size: 1.8em;
+}
+
+.updated {
+    color: #8ae0ff;
+    font-size: 0.9em;
+    margin-bottom: 30px;
+}
+
+.page h3 {
+    color: #f8c952;
+    margin-top: 25px;
+}
+
+.page p {
+    line-height: 1.8;
+    color: #b8b8b8;
+}
+
+.card {
+    background-color: #111;
+    border: 1px solid #2e2e2e;
+    border-radius: 16px;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+
+
+
+
+
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 15px 10%;
+    background-color: #181717;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.MOZA{
+    color: #00b0f0;
+}
+
+.footer-quote p{
+    color: white;
+}
+
+.footer-content h3{
+    color: #f8c952;
+}
+
+.footer-content p{
+    color: white;
+}
+
+.footer-content p a{
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-content p a:hover{
+    color: #b4e7ff;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+        gap: 10px;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+ 
+    
+    
+    
+    
+    
+    .nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    .nav ul li {
+        flex: 1 1 auto; 
+        text-align: center;
+    }
+
+    .header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    
+    
+    
+    
+   
+    
+    .page h1 {
+        font-size: 2em;
+    }
+    
+    
+    
+    
+    
+    
+    .footer {
+        flex-direction: row;
+        text-align: center;
+        gap: 70px;
+        padding: 20px;
+        justify-content: center;
+        align-items: flex-start;
+    }
+    
+}

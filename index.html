@@ -1,0 +1,365 @@
+<html>
+
+     <!-- HEAD -->
+     <header>
+          <meta charset="UTF-8">
+          <title>MOZA | Artist</title>
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">        
+          <link rel="icon" type="image/png" href="favicon.png">    
+
+          <link rel="stylesheet" href="style.css">
+     </header>
+
+
+     <!-- BODY -->
+     <body>
+
+          <!-- HEADER -->
+          <div class="header">
+
+               <div class="logo">
+                    <img src="logo.png">
+               </div>
+
+               <div class="nav">
+                    <ul>
+                         <li><a href="homepage.html#home">Home</a></li>
+                         <li><a href="homepage.html#artists"">Artists</a></li>
+                         <li><a href="homepage.html#about">About</a></li>
+                         <li><a href="homepage.html#contact">Contact</a></li>
+                    </ul>
+               </div>
+               
+               <div class="right-nav">
+
+                    <div class="search-bar">
+                         <input type="search" placeholder="Search...">
+                         <img src="search.png">
+                    </div>
+
+
+                    <!-- ICONS -->
+                    <div class="icons">
+
+                         <!-- CART -->
+                         <div class="icon-dropdown">
+                              <input type="checkbox" id="cart-toggle">
+                              <label for="cart-toggle" class="icon-btn">
+                                   <img src="cart.png">
+                              </label>
+
+                              <div class="dropdown cart-dropdown">
+                                   <p class="empty-cart">🛒 Your cart is empty</p>
+                                   <p class="cart-hint">
+                                        Add a commission or artwork to get started!
+                                   </p>
+                              </div>
+                         </div>
+
+                         <!-- MENU -->
+                         <div class="icon-dropdown">
+                              <input type="checkbox" id="menu-toggle">
+                              <label for="menu-toggle" class="icon-btn">
+                                   <img src="menu.png">
+                              </label>
+
+                              <div class="dropdown menu-dropdown">
+                                   <a href="#">Account</a>
+                                   <a href="#">Settings</a>
+                                   <a href="#">Bookmarks</a>
+                                   <a href="#">Log Out</a>
+                              </div>
+                         </div>
+
+                    </div>
+               </div>
+
+          </div>
+
+
+
+
+          <!-- MAIN CONTAINER -->
+          <div class="main-container">
+
+               <!-- PROFILE -->
+               <div class="profile">
+
+                    <div class="banner">
+                         <img src="banner.jpg">
+                         <div class="gradient"></div>
+                    </div>
+
+                    <div class="profile-content">
+
+                         <div class="profile-left">
+
+                              <div class="profile-info">
+                                   <img src="pfp.png" class="pfp">
+
+                                   <div class="user-id">
+                                        <h2 class="name">Name</h2>
+                                        <p class="username">@username</p>
+                                   </div>
+                              </div>
+
+                              <div class="bio">
+                                   <p class="bio-text">bio</p>
+                              </div>
+
+                              <div class="buttons">
+                                   <button class="follow">Follow</button>
+                                   <button class="message"><img src="message.png"></button>
+                              </div>
+
+                         </div>
+
+                         <div class="profile-right">
+
+                              <details class="about-dropdown">
+                                   <summary class="about-me">About me</summary>
+                                   <p class="about-text">
+                                        Hi! I’m a digital artist who specializes in character illustrations and stylized portraits.
+                                        I enjoy working with vibrant colors, expressive designs, and creating artwork that tells
+                                        a story. I’m open for commissions and always excited to collaborate on creative ide
+                                        s.
+                                   </p>
+                              </details>
+
+                              <p class="socials">Socials:</p>
+
+                              <ul class="soc-links">
+                                   <li><a href="https://www.instagram.com/muizpan?igsh=aHBhdDIzenJubWZy" class="inactive-link">Instagram</a></li>|
+                                   <li><a href="https://ko-fi.com" class="inactive-link">Kofi</a></li>|
+                                   <li><a href="https://www.tiktok.com/@fibercastlepen?_r=1&_t=ZS-92C3bubItdv" class="inactive-link">Tiktok</a></li>|
+                                   <li><a href="https://x.com/muizpan" class="inactive-link">Twitter</a></li>
+                              </ul>
+
+                         </div>
+
+                    </div>
+
+               </div>
+
+
+
+               <!-- TABS -->
+               <div class="tabs">
+
+                    <input type="radio" name="tabset" id="tab-coms" class="tab-input" checked>
+                    <input type="radio" name="tabset" id="tab-shop" class="tab-input">
+                    <input type="radio" name="tabset" id="tab-gallery" class="tab-input">
+
+                    <div class="subnav">
+                         <label for="tab-coms" class="tab-label">Commissions</label>|
+                         <label for="tab-shop" class="tab-label">Shop</label>|
+                         <label for="tab-gallery" class="tab-label">Gallery</label>
+                    </div>
+
+                    <div class="content">
+
+                         <!-- COMMISSIONS -->
+                         <div class="tab-panel" id="coms-panel">
+
+                              <div class="card">
+
+                                   <div class="picture">
+                                        <div class="pic"><img src="head1.jpg"></div>
+                                        <div class="pic"><img src="head2.jpg"></div>
+                                        <div class="pic"><img src="head3.jpg"></div>
+                                   </div>
+                                   
+                                   <div class="description">
+
+                                        <div class="coms-info">
+                                             <h2>Headshot</h2> 
+                                             <h3>₱100 - ₱300</h3>   
+                                        </div>
+                                        
+                                        <div class="card-buttons">
+                                             <button class="coms-now"><a href="https://vgen.co/commission">Commission Now</a></button>
+
+                                             <div class="details-bm">
+                                                  <button class="details"><a href="https://vgen.co/commission">View Details</a></button>
+                                                  <button class="bookmark"><img src="bookmark.png"></button>
+                                             </div>
+                                        </div>
+
+                                   </div>
+                              </div>
+
+                              <div class="card">
+
+                                   <div class="picture">
+                                        <div class="pic"><img src="bust1.jpg"></div>
+                                        <div class="pic"><img src="bust2.jpg"></div>
+                                        <div class="pic"><img src="bust3.jpg"></div>
+                                   </div>
+                                   
+                                   <div class="description">
+
+                                        <div class="coms-info">
+                                             <h2>Bust Shot</h2> 
+                                             <h3>₱150 - ₱400</h3>   
+                                        </div>
+                                        
+                                        <div class="card-buttons">
+                                             <button class="coms-now"><a href="https://vgen.co/commission">Commission Now</a></button>
+
+                                             <div class="details-bm">
+                                                  <button class="details"><a href="https://vgen.co/commission">View Details</a></button>
+                                                  <button class="bookmark"><img src="bookmark.png"></button>
+                                             </div>
+                                        </div>
+
+                                   </div>
+                              </div>
+
+                              <div class="card">
+
+                                   <div class="picture">
+                                        <div class="pic"><img src="waist1.jpg"></div>
+                                        <div class="pic"><img src="waist2.jpg"></div>
+                                        <div class="pic"><img src="waist3.jpg"></div>
+                                   </div>
+                                   
+                                   <div class="description">
+
+                                        <div class="coms-info">
+                                             <h2>Waist Up</h2> 
+                                             <h3>₱200 - ₱500</h3>   
+                                        </div>
+                                        
+                                        <div class="card-buttons">
+                                             <button class="coms-now"><a href="https://vgen.co/commission">Commission Now</a></button>
+
+                                             <div class="details-bm">
+                                                  <button class="details"><a href="https://vgen.co/commission">View Details</a></button>
+                                                  <button class="bookmark"><img src="bookmark.png"></button>
+                                             </div>
+                                        </div>
+
+                                   </div>
+                              </div>
+
+                              <div class="card">
+
+                                   <div class="picture">
+                                        <div class="pic"><img src="body1.jpg"></div>
+                                        <div class="pic"><img src="body2.jpg"></div>
+                                        <div class="pic"><img src="body3.jpg"></div>
+                                   </div>
+                                   
+                                   <div class="description">
+
+                                        <div class="coms-info">
+                                             <h2>Full Body</h2> 
+                                             <h3>₱300 - ₱600</h3>   
+                                        </div>
+                                        
+                                        <div class="card-buttons">
+                                             <button class="coms-now"><a href="https://vgen.co/commission">Commission Now</a></button>
+
+                                             <div class="details-bm">
+                                                  <button class="details"><a href="https://vgen.co/commission">View Details</a></button>
+                                                  <button class="bookmark"><img src="bookmark.png"></button>
+                                             </div>
+                                        </div>
+
+                                   </div>
+                              </div>
+
+                         </div>
+
+
+                         <!-- SHOP -->
+                         <div class="tab-panel" id="shop-panel">
+
+                              <div class="shop-grid">
+
+                                   <div class="shop-card">
+                                        <img src="sample1.jpg" class="shop-img">
+                                        <p class="tag new">1 of a kind</p>
+                                        <h3>Example Character</h3>
+                                        <p class="price">₱780.20</p>
+                                   </div>
+
+                                   <div class="shop-card">
+                                        <img src="sample2.jpg" class="shop-img">
+                                        <p class="tag new">1 of a kind</p>
+                                        <h3>Example Character</h3>
+                                        <p class="price">₱1,462.88</p>
+                                   </div>
+
+                                   <div class="shop-card">
+                                        <img src="sample3.jpg" class="shop-img">
+                                        <p class="tag sold">SOLD</p>
+                                        <h3>Example Character</h3>
+                                        <p class="price">₱676.76</p>
+                                   </div>
+
+                              </div>
+
+                         </div>
+
+
+                         <!-- GALLERY -->
+                         <div class="tab-panel" id="gallery-panel">
+
+                              <div class="gallery-grid">
+                                   <img src="art1.jpg" class="gal-img">
+                                   <img src="art2.jpg" class="gal-img">
+                                   <img src="art3.jpg" class="gal-img">
+                                   <img src="art4.jpg" class="gal-img">
+                                   <img src="art5.jpg" class="gal-img">
+                                   <img src="art6.jpg" class="gal-img">
+                                   <img src="art7.jpg" class="gal-img">
+                                   <img src="art8.jpg" class="gal-img">
+                              </div>
+
+                         </div>
+
+                    </div>
+
+               </div>
+
+          </div>
+
+
+
+
+
+          <!-- FOOTER -->
+          <div class="footer">
+
+               <div class="footer-quote">
+                    <h2 class="MOZA">MOZA</h2>
+                    <p>Many artists, one mosaic.</p>
+                    <p>2025 Moza. All rights reserved.</p>
+               </div>
+               
+               <div class="footer-content">
+                    <h3>Discover</h3>
+                    <p><a href="homepage.html#artists">Artists</a></p>
+                    <p><a href="index.html#gallery-panel">Gallery</a></p>
+                    <p><a href="index.html#coms-panel">Commissions</a></p>
+               </div>
+               
+               <div class="footer-content">
+                    <h3>Resources</h3>
+                    <p><a href="https://mail.google.com/mail/u/0/#inbox">Help Center</a></p>
+                    <p><a href="tc-pp.html#terms">Terms & Conditions</a></p>
+                    <p><a href="tc-pp.html#privacy">Privacy Policy</a></p>
+               </div>
+               
+               <div class="footer-content">
+                    <h3>Socials</h3>
+                    <p><a href="https://www.instagram.com/muizpan?igsh=aHBhdDIzenJubWZy">Instagram</a></p>
+                    <p><a href="https://x.com/muizpan">Twitter</a></p>
+                    <p><a href="https://www.facebook.com/share/1AN36tD3Hi/">Facebook</a></p>
+               </div>
+
+          </div>
+
+     </body>
+</html>
